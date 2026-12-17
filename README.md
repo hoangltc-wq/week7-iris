@@ -1,6 +1,7 @@
 # Bài tập Week 7: Phân loại hoa Iris bằng k-NN và MLP
 
 Họ tên: Cao Tiến Lâm Hoàng  MSSV: 26022853
+Link GitHub: https://github.com/hoangltc-wq/week7-iris
 
 ## 1. Cách chạy
     pip install pandas scikit-learn
